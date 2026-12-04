@@ -6,7 +6,7 @@ truck is due there, rather than "now". Each checkpoint is scored with the risk t
 load-weight rules, and the result is shown on a map. The map also has a corridor heatmap with a
 0–48 h forecast slider.
 
-**Live app:** _add hosted URL_ · **Walkthrough:** _add Loom URL_
+**Live app:** [qroute-production.up.railway.app](https://qroute-production.up.railway.app) · **Walkthrough:** _add Loom URL_
 
 ![stack](https://img.shields.io/badge/React_19-TypeScript-2563eb) ![stack](https://img.shields.io/badge/Django_5.2+-DRF-0b3d4c) ![tests](https://img.shields.io/badge/tests-113_passing-22a06b)
 
