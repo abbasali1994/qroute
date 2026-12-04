@@ -1,0 +1,7 @@
+line-length = 120
+target-version = "py312"
+exclude = [".venv", "staticfiles"]
+
+[lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "B905"]
